@@ -1,0 +1,398 @@
+{
+ "week_of": "2026-11-16",
+ "note": "Not made by the Sunday task: every 10:00 slot Mon-Sun (and the 16:00/18:00 slots) was already scheduled in Metricool by Ian on Instagram, Facebook, TikTok and YouTube (created 2026-11-11, outside this repo), so no new posts were made to avoid double-booking. Private spreadsheet repo was not reachable this run. Listed here so next week can avoid repeating topics.",
+ "posts": [
+  {
+   "when": "2026-11-16T10:00:00",
+   "network": "facebook",
+   "metricool_id": 425220554,
+   "draft": false,
+   "hook": "What a 10% rehab cushion is really for."
+  },
+  {
+   "when": "2026-11-16T10:00:00",
+   "network": "instagram",
+   "metricool_id": 425220569,
+   "draft": false,
+   "hook": "What a 10% rehab cushion is really for."
+  },
+  {
+   "when": "2026-11-16T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426099562,
+   "draft": false,
+   "hook": "4 trades over budget before the rehab is done. That's what the 10% cushion is for. Free calculator at dealledgerhq.com #"
+  },
+  {
+   "when": "2026-11-16T10:00:00",
+   "network": "youtube",
+   "metricool_id": 425220588,
+   "draft": false,
+   "hook": "What a 10% rehab cushion is really for."
+  },
+  {
+   "when": "2026-11-16T16:00:00",
+   "network": "youtube",
+   "metricool_id": 425220650,
+   "draft": false,
+   "hook": "The most you can pay and still get all your cash back."
+  },
+  {
+   "when": "2026-11-16T18:00:00",
+   "network": "facebook",
+   "metricool_id": 425220609,
+   "draft": false,
+   "hook": "The most you can pay and still get all your cash back."
+  },
+  {
+   "when": "2026-11-16T18:00:00",
+   "network": "instagram",
+   "metricool_id": 425220618,
+   "draft": false,
+   "hook": "The most you can pay and still get all your cash back."
+  },
+  {
+   "when": "2026-11-16T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426099576,
+   "draft": false,
+   "hook": "The max you can pay on a BRRRR and still get every dollar back: $96,813 here. Free calculator at dealledgerhq.com #brrrr"
+  },
+  {
+   "when": "2026-11-17T10:00:00",
+   "network": "facebook",
+   "metricool_id": 425220661,
+   "draft": false,
+   "hook": "Vacancy is a real expense."
+  },
+  {
+   "when": "2026-11-17T10:00:00",
+   "network": "instagram",
+   "metricool_id": 425220676,
+   "draft": false,
+   "hook": "Vacancy is a real expense."
+  },
+  {
+   "when": "2026-11-17T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426099588,
+   "draft": false,
+   "hook": "Ignore vacancy and this rental looks like $204 a month. Real number: $102. Free calculator at dealledgerhq.com #landlord"
+  },
+  {
+   "when": "2026-11-17T10:00:00",
+   "network": "youtube",
+   "metricool_id": 425220698,
+   "draft": false,
+   "hook": "Vacancy is a real expense."
+  },
+  {
+   "when": "2026-11-17T16:00:00",
+   "network": "youtube",
+   "metricool_id": 426074976,
+   "draft": false,
+   "hook": "What is ARV?"
+  },
+  {
+   "when": "2026-11-17T18:00:00",
+   "network": "facebook",
+   "metricool_id": 426074916,
+   "draft": false,
+   "hook": "What is ARV?"
+  },
+  {
+   "when": "2026-11-17T18:00:00",
+   "network": "instagram",
+   "metricool_id": 426074867,
+   "draft": false,
+   "hook": "What is ARV?"
+  },
+  {
+   "when": "2026-11-17T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426099602,
+   "draft": false,
+   "hook": "What is ARV? It's what the house sells for fixed up, and every other number starts there. Free calculator at dealledgerh"
+  },
+  {
+   "when": "2026-11-18T10:00:00",
+   "network": "facebook",
+   "metricool_id": 426076001,
+   "draft": false,
+   "hook": "The 70% rule in 20 seconds."
+  },
+  {
+   "when": "2026-11-18T10:00:00",
+   "network": "instagram",
+   "metricool_id": 426075928,
+   "draft": false,
+   "hook": "The 70% rule in 20 seconds."
+  },
+  {
+   "when": "2026-11-18T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426099618,
+   "draft": false,
+   "hook": "The 70% rule in 20 seconds: ARV \u00d7 70% minus repairs. Here that's a $102,375 max offer. Free calculator at dealledgerhq.c"
+  },
+  {
+   "when": "2026-11-18T10:00:00",
+   "network": "youtube",
+   "metricool_id": 426076016,
+   "draft": false,
+   "hook": "The 70% rule in 20 seconds."
+  },
+  {
+   "when": "2026-11-18T16:00:00",
+   "network": "youtube",
+   "metricool_id": 426076131,
+   "draft": false,
+   "hook": "Cash flow vs. cash-on-cash. Which one matters?"
+  },
+  {
+   "when": "2026-11-18T18:00:00",
+   "network": "facebook",
+   "metricool_id": 426076124,
+   "draft": false,
+   "hook": "Cash flow vs. cash-on-cash. Which one matters?"
+  },
+  {
+   "when": "2026-11-18T18:00:00",
+   "network": "instagram",
+   "metricool_id": 426076039,
+   "draft": false,
+   "hook": "Cash flow vs. cash-on-cash. Which one matters?"
+  },
+  {
+   "when": "2026-11-18T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100431,
+   "draft": false,
+   "hook": "Cash flow vs. cash-on-cash: $102 a month is also a 2.5% return on your cash. Check both. Free calculator at dealledgerhq"
+  },
+  {
+   "when": "2026-11-19T10:00:00",
+   "network": "facebook",
+   "metricool_id": 426076191,
+   "draft": false,
+   "hook": "Your first flip: the 5 costs to count."
+  },
+  {
+   "when": "2026-11-19T10:00:00",
+   "network": "instagram",
+   "metricool_id": 426076166,
+   "draft": false,
+   "hook": "Your first flip: the 5 costs to count."
+  },
+  {
+   "when": "2026-11-19T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100452,
+   "draft": false,
+   "hook": "Your first flip: 5 costs to count. Miss one and the profit is wrong. Free calculator at dealledgerhq.com #houseflipping "
+  },
+  {
+   "when": "2026-11-19T10:00:00",
+   "network": "youtube",
+   "metricool_id": 426076211,
+   "draft": false,
+   "hook": "Your first flip: the 5 costs to count."
+  },
+  {
+   "when": "2026-11-19T16:00:00",
+   "network": "youtube",
+   "metricool_id": 426076303,
+   "draft": false,
+   "hook": "What does DSCR mean?"
+  },
+  {
+   "when": "2026-11-19T18:00:00",
+   "network": "facebook",
+   "metricool_id": 426076281,
+   "draft": false,
+   "hook": "What does DSCR mean?"
+  },
+  {
+   "when": "2026-11-19T18:00:00",
+   "network": "instagram",
+   "metricool_id": 426076241,
+   "draft": false,
+   "hook": "What does DSCR mean?"
+  },
+  {
+   "when": "2026-11-19T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100470,
+   "draft": false,
+   "hook": "What does DSCR mean? Income divided by the loan payment. Lenders usually want 1.2 or higher. Free calculator at dealledg"
+  },
+  {
+   "when": "2026-11-20T10:00:00",
+   "network": "facebook",
+   "metricool_id": 426077339,
+   "draft": false,
+   "hook": "Hard money, explained for beginners."
+  },
+  {
+   "when": "2026-11-20T10:00:00",
+   "network": "instagram",
+   "metricool_id": 426077290,
+   "draft": false,
+   "hook": "Hard money, explained for beginners."
+  },
+  {
+   "when": "2026-11-20T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100485,
+   "draft": false,
+   "hook": "Hard money, explained: a short loan for a flip. Here it's $1,250 a month in interest. Free calculator at dealledgerhq.co"
+  },
+  {
+   "when": "2026-11-20T10:00:00",
+   "network": "youtube",
+   "metricool_id": 426077363,
+   "draft": false,
+   "hook": "Hard money, explained for beginners."
+  },
+  {
+   "when": "2026-11-20T16:00:00",
+   "network": "youtube",
+   "metricool_id": 426077446,
+   "draft": false,
+   "hook": "BRRRR in 5 steps."
+  },
+  {
+   "when": "2026-11-20T18:00:00",
+   "network": "facebook",
+   "metricool_id": 426077424,
+   "draft": false,
+   "hook": "BRRRR in 5 steps."
+  },
+  {
+   "when": "2026-11-20T18:00:00",
+   "network": "instagram",
+   "metricool_id": 426077387,
+   "draft": false,
+   "hook": "BRRRR in 5 steps."
+  },
+  {
+   "when": "2026-11-20T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100499,
+   "draft": false,
+   "hook": "BRRRR in 5 steps: buy, rehab, rent, refinance, repeat. $31,211 in, $29,919 back. Free calculator at dealledgerhq.com #br"
+  },
+  {
+   "when": "2026-11-21T10:00:00",
+   "network": "facebook",
+   "metricool_id": 426077501,
+   "draft": false,
+   "hook": "How to make your first offer without guessing."
+  },
+  {
+   "when": "2026-11-21T10:00:00",
+   "network": "instagram",
+   "metricool_id": 426077469,
+   "draft": false,
+   "hook": "How to make your first offer without guessing."
+  },
+  {
+   "when": "2026-11-21T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100518,
+   "draft": false,
+   "hook": "Make your first offer without guessing: find your max, offer below it, know when to walk. Free calculator at dealledgerh"
+  },
+  {
+   "when": "2026-11-21T10:00:00",
+   "network": "youtube",
+   "metricool_id": 426077519,
+   "draft": false,
+   "hook": "How to make your first offer without guessing."
+  },
+  {
+   "when": "2026-11-21T16:00:00",
+   "network": "youtube",
+   "metricool_id": 426077595,
+   "draft": false,
+   "hook": "The 1% rule: a quick test for a rental."
+  },
+  {
+   "when": "2026-11-21T18:00:00",
+   "network": "facebook",
+   "metricool_id": 426077579,
+   "draft": false,
+   "hook": "The 1% rule: a quick test for a rental."
+  },
+  {
+   "when": "2026-11-21T18:00:00",
+   "network": "instagram",
+   "metricool_id": 426077536,
+   "draft": false,
+   "hook": "The 1% rule: a quick test for a rental."
+  },
+  {
+   "when": "2026-11-21T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100539,
+   "draft": false,
+   "hook": "The 1% rule: rent divided by price. This rental passes at 1.2%, but cash flow is only $102 a month. Free calculator at d"
+  },
+  {
+   "when": "2026-11-22T10:00:00",
+   "network": "facebook",
+   "metricool_id": 426078364,
+   "draft": false,
+   "hook": "Wholesaling 101: what is an assignment fee?"
+  },
+  {
+   "when": "2026-11-22T10:00:00",
+   "network": "instagram",
+   "metricool_id": 426078323,
+   "draft": false,
+   "hook": "Wholesaling 101: what is an assignment fee?"
+  },
+  {
+   "when": "2026-11-22T10:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100565,
+   "draft": false,
+   "hook": "What is an assignment fee? Contract at $80,000, assign at $90,000, keep $10,000. Wholesale Deal Analyzer at dealledgerhq"
+  },
+  {
+   "when": "2026-11-22T10:00:00",
+   "network": "youtube",
+   "metricool_id": 426078422,
+   "draft": false,
+   "hook": "Wholesaling 101: what is an assignment fee?"
+  },
+  {
+   "when": "2026-11-22T16:00:00",
+   "network": "youtube",
+   "metricool_id": 426078541,
+   "draft": false,
+   "hook": "3 numbers every new investor should know before making an offer."
+  },
+  {
+   "when": "2026-11-22T18:00:00",
+   "network": "facebook",
+   "metricool_id": 426078513,
+   "draft": false,
+   "hook": "3 numbers every new investor should know before making an offer."
+  },
+  {
+   "when": "2026-11-22T18:00:00",
+   "network": "instagram",
+   "metricool_id": 426078456,
+   "draft": false,
+   "hook": "3 numbers every new investor should know before making an offer."
+  },
+  {
+   "when": "2026-11-22T18:00:00",
+   "network": "tiktok",
+   "metricool_id": 426100578,
+   "draft": false,
+   "hook": "3 numbers to know before you offer: max offer, profit, worst case. Free calculator at dealledgerhq.com #houseflipping #n"
+  }
+ ]
+}
