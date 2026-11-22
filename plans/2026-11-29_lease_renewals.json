@@ -1,0 +1,66 @@
+{
+ "id": "2026-11-29_lease_renewals",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "The lease date most landlords miss.",
+   "sub": "It's not the day the lease ends.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "Start 60 days out.",
+   "sub": "That's when to ask the tenant: renew or move?",
+   "dur": 3.8
+  },
+  {
+   "kind": "stats",
+   "title": "If they renew",
+   "rows": [
+    [
+     "Check local rents first",
+     "Set rent",
+     "good"
+    ],
+    [
+     "Get it signed early",
+     "New lease",
+     "good"
+    ]
+   ],
+   "caption": "No scramble at the last minute.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "If they move",
+   "rows": [
+    [
+     "Paint, clean, repairs",
+     "Turnover",
+     "amber"
+    ],
+    [
+     "Start before it's empty",
+     "Marketing",
+     "amber"
+    ]
+   ],
+   "caption": "Every empty month is rent you don't get back.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Track every lease end date.",
+   "sub": "One list, sorted by date. Check it every month.",
+   "dur": 3.8
+  },
+  {
+   "kind": "end",
+   "title": "Run your rentals like a business",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

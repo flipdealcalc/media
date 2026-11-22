@@ -1,0 +1,12 @@
+{
+ "id": "2026-11-28_small_house_70pct",
+ "music": "tense",
+ "scenes": [
+  {"kind": "card", "title": "The 70% rule breaks on small houses.", "sub": "Here's a $110K flip.", "dur": 3.2},
+  {"kind": "stats", "title": "2 bed bungalow", "rows": [["Asking", "$55,000", "ink"], ["ARV", "$110,000", "ink"], ["Size", "850 sq ft", "ink"], ["Rehab (average)", "$25,713", "amber"]], "caption": "Example deal.", "dur": 4.2},
+  {"kind": "stats", "title": "Two max offers", "rows": [["70% rule", "$51,288", "ink"], ["True cost", "$29,903", "bad"]], "caption": "Same house. Very different answer.", "dur": 4.4},
+  {"kind": "card", "title": "Why?", "sub": "Holding costs don't shrink with the house. $10,800 over 6 months here.", "dur": 4.4},
+  {"kind": "shot", "img": "shots/s1128_verdict.jpg", "title": "Asking is $25,097 over max", "caption": "Profit at asking $4,527. Worst case −$10,896.", "dur": 4.2},
+  {"kind": "end", "title": "On cheap houses, count every cost", "cta": "Free calculator · link in bio", "dur": 3.4}
+ ]
+}

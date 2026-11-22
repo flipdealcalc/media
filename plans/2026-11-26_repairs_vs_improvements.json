@@ -1,0 +1,12 @@
+{
+ "id": "2026-11-26_repairs_vs_improvements",
+ "music": "chill",
+ "scenes": [
+  {"kind": "card", "title": "Repair or improvement?", "sub": "Your rental books need to know the difference.", "dur": 3.2},
+  {"kind": "stats", "title": "Repair: keeps it working", "rows": [["Fix a leaky faucet", "Repair", "good"], ["Patch a few shingles", "Repair", "good"], ["Replace a broken window pane", "Repair", "good"]], "caption": "Small fixes that keep the place in normal shape.", "dur": 4.4},
+  {"kind": "stats", "title": "Improvement: makes it better", "rows": [["Whole new roof", "Improvement", "amber"], ["New HVAC system", "Improvement", "amber"], ["Adding a bathroom", "Improvement", "amber"]], "caption": "Bigger work that upgrades, adds to, or extends the life of the property.", "dur": 4.6},
+  {"kind": "card", "title": "Why it matters", "sub": "They usually get handled differently at tax time.", "dur": 3.4},
+  {"kind": "card", "title": "Log each one as it happens.", "sub": "Date, cost, what was done, and which bucket. Then ask your CPA how to treat it.", "dur": 4.2},
+  {"kind": "end", "title": "Keep clean books on every door", "cta": "Free calculator · link in bio", "dur": 3.4}
+ ]
+}
