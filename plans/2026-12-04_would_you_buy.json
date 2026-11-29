@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-04_would_you_buy",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Would you buy this flip?",
+   "sub": "3 bed split-level. Run it with me.",
+   "dur": 3.0
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$145,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$228,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,350 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (heavy)",
+     "$51,975",
+     "amber"
+    ]
+   ],
+   "caption": "Looks like a big spread on paper.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "The real costs",
+   "rows": [
+    [
+     "Buying costs",
+     "$6,375",
+     "amber"
+    ],
+    [
+     "Holding (6 months)",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Selling costs",
+     "$18,180",
+     "amber"
+    ]
+   ],
+   "caption": "The costs the spread leaves out.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/w1204_profit.jpg",
+   "title": "Profit at asking: −$4,330",
+   "caption": "Worst case: −$28,573",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/w1204_verdict.jpg",
+   "title": "Max offer: $107,625",
+   "caption": "Asking is $37,375 over max. Pass or negotiate.",
+   "dur": 4.2
+  },
+  {
+   "kind": "card",
+   "title": "Would you make an offer?",
+   "sub": "Comment your answer.",
+   "dur": 3.0
+  },
+  {
+   "kind": "end",
+   "title": "Run the real numbers first",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

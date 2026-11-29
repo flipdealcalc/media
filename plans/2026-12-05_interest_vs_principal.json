@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-05_interest_vs_principal",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Your rental loan payment isn't one expense.",
+   "sub": "Split it before it hits your books.",
+   "dur": 3.4
+  },
+  {
+   "kind": "stats",
+   "title": "Each payment has parts",
+   "rows": [
+    [
+     "Interest",
+     "Own line",
+     "amber"
+    ],
+    [
+     "Principal",
+     "Loan payoff",
+     "ink"
+    ],
+    [
+     "Escrow",
+     "Taxes + ins.",
+     "ink"
+    ]
+   ],
+   "caption": "Check your lender's statement for the split.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Why it matters",
+   "sub": "Interest is the cost of borrowing. Principal pays down the balance. Track them separately.",
+   "dur": 4.2
+  },
+  {
+   "kind": "card",
+   "title": "Log the split every month.",
+   "sub": "Your year-end statement should match. Ask your CPA how to report it.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "Keep clean books on every door",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

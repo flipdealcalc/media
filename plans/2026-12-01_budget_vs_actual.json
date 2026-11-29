@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-01_budget_vs_actual",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Your rehab budget is a guess until you track it.",
+   "sub": "Budget vs actual, line by line.",
+   "dur": 3.4
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_fliptrk_budget.jpg",
+   "crop": [
+    0,
+    0,
+    1300,
+    850
+   ],
+   "title": "Budget vs spent, every trade",
+   "caption": "Example flip in the Flip Project Tracker.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "What to log",
+   "rows": [
+    [
+     "Each invoice",
+     "Same day",
+     "ink"
+    ],
+    [
+     "Each trade",
+     "Own line",
+     "ink"
+    ],
+    [
+     "Over budget",
+     "Flag it",
+     "bad"
+    ]
+   ],
+   "caption": "Small overruns add up fast.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Catch it mid-rehab, not at closing.",
+   "sub": "Over on one trade? Find the cut on another before the money's gone.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "Track the money as it goes out",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

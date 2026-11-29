@@ -1,0 +1,83 @@
+{
+ "id": "2026-11-30_arv_average_comp",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Don't pull ARV from the average comp.",
+   "sub": "Same house. Two ARVs. Watch the profit.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "3 bed ranch",
+   "rows": [
+    [
+     "Asking",
+     "$120,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,200 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (average)",
+     "$36,300",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal.",
+   "dur": 4.0
+  },
+  {
+   "kind": "stats",
+   "title": "Average comp: $205K",
+   "rows": [
+    [
+     "Max offer",
+     "$105,892",
+     "ink"
+    ],
+    [
+     "Profit at asking",
+     "$15,681",
+     "good"
+    ]
+   ],
+   "caption": "Looks workable if you negotiate.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "Low-end comp: $185K",
+   "rows": [
+    [
+     "Max offer",
+     "$87,666",
+     "ink"
+    ],
+    [
+     "Profit at asking",
+     "−$2,820",
+     "bad"
+    ]
+   ],
+   "caption": "Same house. Now it loses money.",
+   "dur": 4.2
+  },
+  {
+   "kind": "card",
+   "title": "Use the low end of your comps.",
+   "sub": "If the deal only works at the average, it doesn't really work.",
+   "dur": 4.0
+  },
+  {
+   "kind": "end",
+   "title": "Run it at the low comp first",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

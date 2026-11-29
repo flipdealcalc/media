@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02_run_a_flip",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Run a flip with me.",
+   "sub": "2 bed bungalow, light rehab.",
+   "dur": 3.0
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$92,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$172,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,050 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (light)",
+     "$17,325",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Every cost counted",
+   "rows": [
+    [
+     "Buying costs",
+     "$5,580",
+     "amber"
+    ],
+    [
+     "Holding (6 months)",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Selling costs",
+     "$13,460",
+     "amber"
+    ]
+   ],
+   "caption": "The costs a quick spread leaves out.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/r1202_offer.jpg",
+   "title": "Max offer: $94,793",
+   "caption": "Asking is $2,793 under max.",
+   "dur": 4.0
+  },
+  {
+   "kind": "shot",
+   "img": "shots/r1202_verdict.jpg",
+   "title": "Verdict: GO",
+   "caption": "Profit at asking $32,835. Worst case $12,778.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "Know your number before you offer",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

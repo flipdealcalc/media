@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-06_listing_cash_flow",
+ "music": "playful",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "\"Cash flows!\" says the listing.",
+   "sub": "Here's what that number usually leaves out.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "Often missing",
+   "rows": [
+    [
+     "Vacancy",
+     "Missing",
+     "bad"
+    ],
+    [
+     "Repairs + capex",
+     "Missing",
+     "bad"
+    ],
+    [
+     "Management",
+     "Missing",
+     "bad"
+    ]
+   ],
+   "caption": "Listings tend to show rent minus mortgage.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Vacancy",
+   "sub": "Turnovers happen. Empty months still have a mortgage.",
+   "dur": 3.8
+  },
+  {
+   "kind": "card",
+   "title": "Capex",
+   "sub": "Roofs, water heaters and HVAC wear out. Set money aside every month.",
+   "dur": 3.8
+  },
+  {
+   "kind": "card",
+   "title": "Run your own numbers.",
+   "sub": "Use your own rent, taxes and insurance quotes, not the listing's.",
+   "dur": 4.0
+  },
+  {
+   "kind": "end",
+   "title": "Count every cost on every door",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

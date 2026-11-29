@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-03_brrrr_seasoning",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "The BRRRR mistake that stalls the refi.",
+   "sub": "Not checking seasoning first.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "What is seasoning?",
+   "sub": "How long a lender wants you to own the house before a cash-out refi.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "Ask your refi lender",
+   "rows": [
+    [
+     "Seasoning",
+     "How long?",
+     "amber"
+    ],
+    [
+     "Appraisal",
+     "Which rules?",
+     "amber"
+    ],
+    [
+     "Max LTV",
+     "How much?",
+     "amber"
+    ]
+   ],
+   "caption": "Rules differ by lender and loan type.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Why it matters",
+   "sub": "Your cash stays stuck in the deal until the refi closes. Plan your holding costs for the wait.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Get answers before you buy.",
+   "sub": "Then plan the holding costs for the wait.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "Line up the refi before the buy",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

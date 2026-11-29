@@ -1,0 +1,332 @@
+{
+ "mao_true": "$94,793",
+ "mao_70": "$103,075",
+ "max_offer": "$94,793",
+ "room_vs_asking": "+$2,793",
+ "profit_at_asking": "$32,835",
+ "profit_pct_arv": "19.1%",
+ "worst_case": "$12,778",
+ "verdict": "GO",
+ "verdict_line": "Works at asking with room to spare",
+ "rehab_budget": "$17,325",
+ "holding": "$10,800",
+ "selling": "$13,460",
+ "acquisition": "$5,580",
+ "loan_table_cash": [
+  [
+   "",
+   "Hard money",
+   "Conventional",
+   "HELOC"
+  ],
+  [
+   "Loan amount",
+   "$90,925",
+   "$90,925",
+   "$90,925"
+  ],
+  [
+   "Purchase (80% of $92,000)",
+   "$73,600",
+   "$73,600",
+   "$73,600"
+  ],
+  [
+   "Rehab budget, paid in 6 draws of $2,888",
+   "$17,325",
+   "$17,325",
+   "$17,325"
+  ],
+  [
+   "Your cash"
+  ],
+  [
+   "Down payment (20% of price)",
+   "$18,400",
+   "$18,400",
+   "$18,400"
+  ],
+  [
+   "Title + closing, appraisal, due diligence",
+   "$2,580",
+   "$2,580",
+   "$2,580"
+  ],
+  [
+   "Buyer's agent fee",
+   "$0",
+   "$0",
+   "$0"
+  ],
+  [
+   "Points (on the full loan)",
+   "$1,819",
+   "$909",
+   "$0"
+  ],
+  [
+   "Lender fees",
+   "$1,495",
+   "$1,800",
+   "$500"
+  ],
+  [
+   "Cash due at closing",
+   "$24,294",
+   "$23,689",
+   "$21,480"
+  ],
+  [
+   "Rehab out of pocket",
+   "$0 \u00b7 financed",
+   "$0 \u00b7 financed",
+   "$0 \u00b7 financed"
+  ],
+  [
+   "Monthly payment, first \u2192 last month",
+   "$701 \u2192 $833",
+   "$661 \u2192 $661",
+   "$468 \u2192 $557"
+  ],
+  [
+   "Payments for 6 months",
+   "$4,604",
+   "$3,965",
+   "$3,076"
+  ],
+  [
+   "of which interest",
+   "$4,604",
+   "$3,585",
+   "$3,076"
+  ],
+  [
+   "Draw inspection fees",
+   "$1,200",
+   "$900",
+   "$0"
+  ],
+  [
+   "Holding costs: insurance, taxes, utilities, mowing ($550/mo \u00d7 6)",
+   "$3,300",
+   "$3,300",
+   "$3,300"
+  ],
+  [
+   "Total out of pocket before refi",
+   "$33,397",
+   "$31,854",
+   "$27,856"
+  ]
+ ],
+ "loan_table_sell_cases": [
+  [
+   "",
+   "Hard money",
+   "Conventional",
+   "HELOC"
+  ],
+  [
+   "Sale at month 6"
+  ],
+  [
+   "Sale price (ARV)",
+   "$172,000",
+   "$172,000",
+   "$172,000"
+  ],
+  [
+   "Selling costs (commission, title, buyer repairs, photos)",
+   "\u2212$13,460",
+   "\u2212$13,460",
+   "\u2212$13,460"
+  ],
+  [
+   "Pays off the loan",
+   "\u2212$90,925",
+   "\u2212$90,545",
+   "\u2212$90,925"
+  ],
+  [
+   "Net proceeds to you at closing",
+   "$67,615",
+   "$67,995",
+   "$67,615"
+  ],
+  [
+   "Your cash in"
+  ],
+  [
+   "Cash due at closing",
+   "$24,294",
+   "$23,689",
+   "$21,480"
+  ],
+  [
+   "Loan payments through the sale (6 months)",
+   "$4,604",
+   "$3,965",
+   "$3,076"
+  ],
+  [
+   "Draw inspection fees",
+   "$1,200",
+   "$900",
+   "$0"
+  ],
+  [
+   "Holding costs (insurance, taxes, utilities, mowing)",
+   "$3,300",
+   "$3,300",
+   "$3,300"
+  ],
+  [
+   "Total cash invested",
+   "$33,397",
+   "$31,854",
+   "$27,856"
+  ],
+  [
+   "Result"
+  ],
+  [
+   "Profit",
+   "$34,218",
+   "$36,141",
+   "$39,759"
+  ],
+  [
+   "Profit % of ARV",
+   "19.9%",
+   "21.0%",
+   "23.1%"
+  ],
+  [
+   "Return on your cash",
+   "102.5%",
+   "113.5%",
+   "142.7%"
+  ],
+  [
+   "Annualized return",
+   "204.9%",
+   "226.9%",
+   "285.5%"
+  ],
+  [
+   "Cost of the financing through the sale"
+  ],
+  [
+   "Points + lender fees",
+   "$3,314",
+   "$2,709",
+   "$500"
+  ],
+  [
+   "Draw fees",
+   "$1,200",
+   "$900",
+   "$0"
+  ],
+  [
+   "Interest through the sale",
+   "$4,604",
+   "$3,585",
+   "$3,076"
+  ],
+  [
+   "Total financing cost",
+   "$9,117",
+   "$7,195",
+   "$3,576"
+  ],
+  [
+   "Best case: sells for $177,160 (+3%) at month 6"
+  ],
+  [
+   "Profit",
+   "$38,991",
+   "$40,914",
+   "$44,532"
+  ],
+  [
+   "Return on your cash",
+   "116.7%",
+   "128.4%",
+   "159.9%"
+  ],
+  [
+   "Total cash invested",
+   "$33,397",
+   "$31,854",
+   "$27,856"
+  ],
+  [
+   "Financing cost",
+   "$9,117",
+   "$7,195",
+   "$3,576"
+  ],
+  [
+   "Expected: sells for $172,000 at month 6"
+  ],
+  [
+   "Profit",
+   "$34,218",
+   "$36,141",
+   "$39,759"
+  ],
+  [
+   "Worst case: sells for $163,400 (\u22125%) at month 10, 3% concessions"
+  ],
+  [
+   "Buyer concessions",
+   "\u2212$4,902",
+   "\u2212$4,902",
+   "\u2212$4,902"
+  ],
+  [
+   "Hard money extension fee",
+   "$0",
+   "$0",
+   "$0"
+  ],
+  [
+   "Profit",
+   "$15,827",
+   "$18,702",
+   "$22,474"
+  ],
+  [
+   "Return on your cash",
+   "40.7%",
+   "51.0%",
+   "69.6%"
+  ],
+  [
+   "Total cash invested",
+   "$38,931",
+   "$36,698",
+   "$32,284"
+  ],
+  [
+   "Financing cost",
+   "$12,451",
+   "$9,576",
+   "$5,804"
+  ],
+  [
+   "Swing from best to worst",
+   "$23,164",
+   "$22,212",
+   "$22,058"
+  ]
+ ],
+ "inputs": {
+  "asking": 92000.0,
+  "sqft": 1050.0,
+  "arv": 172000.0,
+  "level": "light",
+  "extra": []
+ }
+}
