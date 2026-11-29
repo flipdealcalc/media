@@ -13,7 +13,11 @@
    "tiktok": "Average comp says profit $15,681. Low-end comp says −$2,820. Same house. Link is on my IG @dealledgerhq #houseflipping #arv #fixandflip #dealanalysis",
    "tiktok_title": "Don't pull ARV from the average comp",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-11-30_arv_average_comp.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446705477,
+    "facebook": 446705971,
+    "tiktok": 446705991
+   }
   },
   {
    "date": "2026-12-01",
@@ -24,7 +28,11 @@
    "tiktok": "Your rehab budget is a guess until you track it. Log every invoice and flag overruns mid-rehab. Link is on my IG @dealledgerhq #houseflipping #rehab #fixandflip",
    "tiktok_title": "Budget vs actual on a flip",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-01_budget_vs_actual.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446706016,
+    "facebook": 446706030,
+    "tiktok": 446706049
+   }
   },
   {
    "date": "2026-12-02",
@@ -35,7 +43,11 @@
    "tiktok": "$92K asking, $172K ARV, light rehab. Max offer $94,793. Verdict: GO. Link is on my IG @dealledgerhq #houseflipping #fixandflip #dealanalysis #realestateinvesting",
    "tiktok_title": "Run a flip with me",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-02_run_a_flip.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446706079,
+    "facebook": 446706104,
+    "tiktok": 446706130
+   }
   },
   {
    "date": "2026-12-03",
@@ -46,7 +58,11 @@
    "tiktok": "BRRRR tip: ask your refi lender about seasoning before you buy, or your cash sits stuck in the deal. Link is on my IG @dealledgerhq #brrrr #brrrrmethod #realestateinvesting",
    "tiktok_title": "The BRRRR mistake that stalls the refi",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-03_brrrr_seasoning.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446706870,
+    "facebook": 446706888,
+    "tiktok": 446706912
+   }
   },
   {
    "date": "2026-12-04",
@@ -57,7 +73,11 @@
    "tiktok": "$145K asking, $228K ARV. Profit at asking: −$4,330. Would you buy it? Link is on my IG @dealledgerhq #houseflipping #fixandflip #dealanalysis #realestateinvesting",
    "tiktok_title": "Would you buy this flip?",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-04_would_you_buy.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446706932,
+    "facebook": 446706942,
+    "tiktok": 446706953
+   }
   },
   {
    "date": "2026-12-05",
@@ -68,7 +88,11 @@
    "tiktok": "Your rental loan payment has parts: interest, principal, escrow. Log the split monthly and ask your CPA. Link is on my IG @dealledgerhq #landlord #rentalproperty #bookkeeping",
    "tiktok_title": "Your loan payment isn't one expense",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-05_interest_vs_principal.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446706969,
+    "facebook": 446706985,
+    "tiktok": 446707002
+   }
   },
   {
    "date": "2026-12-06",
@@ -79,7 +103,22 @@
    "tiktok": "The listing says it cash flows. It usually skipped vacancy, capex and management. Link is on my IG @dealledgerhq #rentalproperty #landlord #cashflow #realestateinvesting",
    "tiktok_title": "\"Cash flows!\" says the listing",
    "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-06_listing_cash_flow.mp4",
-   "metricool_ids": {}
+   "metricool_ids": {
+    "instagram": 446707027,
+    "facebook": 446707041,
+    "tiktok": 446707053
+   }
   }
- ]
+ ],
+ "last_week_results": {
+  "period": "2026-11-23 to 2026-11-28 (Nov 29 not yet in data)",
+  "instagram_views": 33,
+  "tiktok_views": 680,
+  "facebook_views": 832,
+  "top": {
+   "facebook": "napkin math $68K vs $34K (230 views, Nov 24)",
+   "tiktok": "70% rule on small houses (133 views, Nov 28)",
+   "instagram": "first-rental cash $48,900 (18 views, Nov 23)"
+  }
+ }
 }
