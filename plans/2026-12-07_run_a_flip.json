@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-07_run_a_flip",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Run a flip with me.",
+   "sub": "3 bed ranch, average rehab.",
+   "dur": 3.0
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$88,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$185,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,200 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (average)",
+     "$36,300",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Every cost counted",
+   "rows": [
+    [
+     "Buying costs",
+     "$5,520",
+     "amber"
+    ],
+    [
+     "Holding (6 months)",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Selling costs",
+     "$14,720",
+     "amber"
+    ]
+   ],
+   "caption": "The costs a quick spread leaves out.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/m1207_offer.jpg",
+   "title": "Max offer: $87,666",
+   "caption": "Asking is $334 over max.",
+   "dur": 4.0
+  },
+  {
+   "kind": "shot",
+   "img": "shots/m1207_verdict.jpg",
+   "title": "Verdict: negotiate",
+   "caption": "Profit at asking $29,661. Worst case $8,632.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "$334 over max? Make the offer at your number",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

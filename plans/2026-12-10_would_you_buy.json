@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-10_would_you_buy",
+ "music": "playful",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Would you buy this flip?",
+   "sub": "3 bed two-story, average rehab.",
+   "dur": 3.0
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$159,900",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$239,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,500 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (average)",
+     "$45,375",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal. Looks like a big spread.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "Every cost counted",
+   "rows": [
+    [
+     "Buying costs",
+     "$6,599",
+     "amber"
+    ],
+    [
+     "Holding (6 months)",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Selling costs",
+     "$18,906",
+     "amber"
+    ]
+   ],
+   "caption": "Add them up before you decide.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/w1210_profit.jpg",
+   "title": "Profit at asking: −$2,579",
+   "caption": "Worst case: −$27,644.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/w1210_offer.jpg",
+   "title": "Max offer: $121,925",
+   "caption": "Asking is $37,975 over max.",
+   "dur": 4.0
+  },
+  {
+   "kind": "end",
+   "title": "Would you make an offer? Comment below",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

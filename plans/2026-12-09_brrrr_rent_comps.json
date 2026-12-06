@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-09_brrrr_rent_comps",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "BRRRR mistake:",
+   "sub": "Guessing the rent.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "Rent sets the refi.",
+   "sub": "Your cash flow, and often what a lender will loan, starts with what the house rents for.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Before you buy",
+   "rows": [
+    [
+     "Rented comps",
+     "Same size",
+     "amber"
+    ],
+    [
+     "Location",
+     "Same area",
+     "amber"
+    ],
+    [
+     "Rent source",
+     "Signed leases",
+     "amber"
+    ]
+   ],
+   "caption": "Asking rents aren't signed leases.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Ask a local property manager.",
+   "sub": "They see what actually leases, and how fast.",
+   "dur": 4.0
+  },
+  {
+   "kind": "card",
+   "title": "Use the low end.",
+   "sub": "If the deal only works at the top rent, it's not a BRRRR yet.",
+   "dur": 4.0
+  },
+  {
+   "kind": "end",
+   "title": "Check rent before you buy",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

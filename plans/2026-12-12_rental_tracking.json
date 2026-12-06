@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-12_rental_tracking",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Own 2+ rentals?",
+   "sub": "Track each one on its own.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "One account, one big total",
+   "sub": "hides which property is carrying the others.",
+   "dur": 4.0
+  },
+  {
+   "kind": "stats",
+   "title": "Per property, every month",
+   "rows": [
+    [
+     "Rent collected",
+     "Logged",
+     "good"
+    ],
+    [
+     "Repairs",
+     "Tagged",
+     "amber"
+    ],
+    [
+     "Loan payment",
+     "Split out",
+     "amber"
+    ]
+   ],
+   "caption": "Same categories for every house.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Keep the receipt with the property.",
+   "sub": "Date, vendor, amount, which house.",
+   "dur": 4.0
+  },
+  {
+   "kind": "card",
+   "title": "Tax time gets easier.",
+   "sub": "Ask your CPA how to report it.",
+   "dur": 3.6
+  },
+  {
+   "kind": "end",
+   "title": "Know what each rental earns",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-08_holding_costs",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "The flip cost nobody budgets:",
+   "sub": "Every extra month you own it.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "Same house",
+   "rows": [
+    [
+     "Asking",
+     "$110,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$182,000",
+     "ink"
+    ],
+    [
+     "Rehab (light)",
+     "$18,975",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal.",
+   "dur": 4.0
+  },
+  {
+   "kind": "stats",
+   "title": "Held 6 months",
+   "rows": [
+    [
+     "Holding costs",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Profit at asking",
+     "$22,140",
+     "good"
+    ],
+    [
+     "Max offer",
+     "$102,257",
+     "ink"
+    ]
+   ],
+   "caption": "Insurance, taxes, utilities, loan interest.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Held 10 months",
+   "rows": [
+    [
+     "Holding costs",
+     "$18,000",
+     "bad"
+    ],
+    [
+     "Profit at asking",
+     "$14,940",
+     "bad"
+    ],
+    [
+     "Max offer",
+     "$95,163",
+     "ink"
+    ]
+   ],
+   "caption": "Slow permits. Slow contractor. Slow sale.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Budget the slow version.",
+   "sub": "If the deal only works when everything goes fast, it doesn't work.",
+   "dur": 4.0
+  },
+  {
+   "kind": "end",
+   "title": "Count every month you hold it",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

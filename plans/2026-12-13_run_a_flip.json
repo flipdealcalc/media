@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-13_run_a_flip",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Run a flip with me.",
+   "sub": "4 bed split-level, light rehab.",
+   "dur": 3.0
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$139,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$245,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,400 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (light)",
+     "$23,100",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Every cost counted",
+   "rows": [
+    [
+     "Buying costs",
+     "$6,285",
+     "amber"
+    ],
+    [
+     "Holding (6 months)",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Selling costs",
+     "$19,022",
+     "amber"
+    ]
+   ],
+   "caption": "The costs a quick spread leaves out.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/s1213_offer.jpg",
+   "title": "Max offer: $148,400",
+   "caption": "Asking is $9,400 under max.",
+   "dur": 4.0
+  },
+  {
+   "kind": "shot",
+   "img": "shots/s1213_verdict.jpg",
+   "title": "Verdict: GO",
+   "caption": "Profit at asking $46,794. Worst case $21,280.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "Know your number before you offer",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

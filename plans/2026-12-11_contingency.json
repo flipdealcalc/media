@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-11_contingency",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Old house, 10% cushion?",
+   "sub": "Maybe not enough.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "1920s two-story",
+   "rows": [
+    [
+     "Asking",
+     "$95,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$199,000",
+     "ink"
+    ],
+    [
+     "Rehab estimate",
+     "$45,500",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal. Heavy rehab.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "10% contingency",
+   "rows": [
+    [
+     "Rehab budget",
+     "$50,050",
+     "amber"
+    ],
+    [
+     "Profit at asking",
+     "$21,549",
+     "good"
+    ],
+    [
+     "Worst case",
+     "−$526",
+     "bad"
+    ]
+   ],
+   "caption": "The usual cushion.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "20% contingency",
+   "rows": [
+    [
+     "Rehab budget",
+     "$54,600",
+     "amber"
+    ],
+    [
+     "Profit at asking",
+     "$16,931",
+     "good"
+    ],
+    [
+     "Worst case",
+     "−$5,144",
+     "bad"
+    ]
+   ],
+   "caption": "Same house. Bigger cushion.",
+   "dur": 4.2
+  },
+  {
+   "kind": "card",
+   "title": "Old houses hide things.",
+   "sub": "Wiring, plumbing, foundation. Size the cushion to the house, then check the deal still works.",
+   "dur": 4.4
+  },
+  {
+   "kind": "end",
+   "title": "Size the cushion to the house",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}
