@@ -1,0 +1,91 @@
+{
+ "week_of": "2026-12-14",
+ "time": "10:00",
+ "timezone": "America/Indianapolis",
+ "note": "Private spreadsheet repo (flipdealcalc/Deal-Ledger-Private) not reachable this run (no add_repo tool in the session and git clone needs credentials), so no rental/BRRRR deal numbers: those slots are tips; flip numbers from calc_shot.py. Store links could not be fetched (permission request unanswered in unattended run), so captions carry no product URLs and Facebook uses 'Comment CALC'. No sales post this week. YouTube is connected in Metricool but not covered by the RUNBOOK, so nothing was scheduled there.",
+ "last_week_results": {
+  "instagram_reel_views": 14,
+  "tiktok_video_views": 400,
+  "facebook_reel_views": 370,
+  "top": "2026-12-08 holding costs (196 FB views, 92 TikTok views)"
+ },
+ "posts": [
+  {
+   "date": "2026-12-14",
+   "file": "posts/2026-12-14_run_a_flip.mp4",
+   "topic": "run a flip: $79,900 brick ranch, average rehab (pass or negotiate)",
+   "instagram": "Run a flip with me.\n\n3 bed brick ranch, 1,050 sq ft. Asking $79,900, ARV $159,000, average rehab $31,763.\nMax offer: $68,508. Asking is $11,392 over max.\nProfit at asking $18,438. Worst case −$648. Verdict: pass or negotiate.\n\nComment CALC and I'll DM you the free calculator.\n\n#houseflipping #fixandflip #dealanalysis #realestateinvesting #newinvestor\n\nExample deal. Estimates only. Not financial advice.",
+   "facebook": "Run a flip with me.\n\n3 bed brick ranch, 1,050 sq ft. Asking $79,900, ARV $159,000, average rehab $31,763.\nMax offer: $68,508. Asking is $11,392 over max.\nProfit at asking $18,438. Worst case −$648. Verdict: pass or negotiate.\n\nComment CALC and we'll send you the free calculator.\n\n#houseflipping #fixandflip #dealanalysis\n\nExample deal. Estimates only. Not financial advice.",
+   "tiktok": "$79,900 asking, $159K ARV, average rehab. Max offer $68,508, so asking is $11,392 over. Pass or negotiate. Link is on my IG @dealledgerhq #houseflipping #fixandflip #dealanalysis #realestateinvesting",
+   "tiktok_title": "Run a flip with me",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-14_run_a_flip.mp4",
+   "metricool_ids": {}
+  },
+  {
+   "date": "2026-12-15",
+   "file": "posts/2026-12-15_rental_seller_docs.mp4",
+   "topic": "rental: paperwork to get from the seller of a rented house (tip)",
+   "instagram": "Buying a rented house? Ask the seller for these first.\n\nLeases for every unit, the rent roll, and where the deposits are held.\nThen: who pays which utility, 2 years of repair history, and any late payers in the last 12 months.\nRun the numbers on signed leases. No paperwork? Price it like the house is empty.\n\nComment CALC and I'll DM you the free calculator.\n\n#rentalproperty #landlord #realestateinvesting #buyandhold #newinvestor",
+   "facebook": "Buying a rented house? Ask the seller for these first.\n\nLeases for every unit, the rent roll, and where the deposits are held.\nThen: who pays which utility, 2 years of repair history, and any late payers in the last 12 months.\nRun the numbers on signed leases. No paperwork? Price it like the house is empty.\n\nComment CALC and we'll send you the free calculator.\n\n#rentalproperty #landlord #realestateinvesting",
+   "tiktok": "Buying a rented house? Get the leases, rent roll and deposit info first. No paperwork? Price it like it's empty. Link is on my IG @dealledgerhq #rentalproperty #landlord #realestateinvesting",
+   "tiktok_title": "Buying a rented house?",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-15_rental_seller_docs.mp4",
+   "metricool_ids": {}
+  },
+  {
+   "date": "2026-12-16",
+   "file": "posts/2026-12-16_lien_waivers.mp4",
+   "topic": "tracking: lien waiver on every draw (flip)",
+   "instagram": "Paying a contractor draw? Get a lien waiver every time.\n\nIf your contractor doesn't pay a supplier or sub, they may be able to put a lien on your house.\nEvery draw: a waiver from the contractor (and big suppliers), filed with that draw. Track draw date, amount, work done, waiver received.\nRules vary by state: ask your title company or attorney which forms to use.\n\nComment CALC and I'll DM you the free calculator.\n\n#houseflipping #fixandflip #rehab #realestateinvesting #contractor\n\nNot legal advice.",
+   "facebook": "Paying a contractor draw? Get a lien waiver every time.\n\nIf your contractor doesn't pay a supplier or sub, they may be able to put a lien on your house.\nEvery draw: a waiver from the contractor (and big suppliers), filed with that draw. Track draw date, amount, work done, waiver received.\nRules vary by state: ask your title company or attorney which forms to use.\n\nComment CALC and we'll send you the free calculator.\n\n#houseflipping #fixandflip #rehab\n\nNot legal advice.",
+   "tiktok": "Paying a contractor draw? Get a lien waiver every time and file it with that draw. Link is on my IG @dealledgerhq #houseflipping #fixandflip #rehab",
+   "tiktok_title": "Lien waiver on every draw",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-16_lien_waivers.mp4",
+   "metricool_ids": {}
+  },
+  {
+   "date": "2026-12-17",
+   "file": "posts/2026-12-17_would_you_buy.mp4",
+   "topic": "would you buy this? $124,900 ask, $205K ARV flip, heavy rehab (pass)",
+   "instagram": "Would you buy this flip?\n\n3 bed cape cod, 1,350 sq ft. Asking $124,900, ARV $205,000, heavy rehab $51,975.\nAdd buying, holding and selling costs and profit at asking is −$5,203. Max offer: $90,217.\n\nWould you make an offer? Comment your answer.\n\n#houseflipping #fixandflip #dealanalysis #realestateinvesting #wouldyoubuy\n\nExample deal. Estimates only. Not financial advice.",
+   "facebook": "Would you buy this flip?\n\n3 bed cape cod, 1,350 sq ft. Asking $124,900, ARV $205,000, heavy rehab $51,975.\nAdd buying, holding and selling costs and profit at asking is −$5,203. Max offer: $90,217.\n\nWould you make an offer? Comment your answer.\n\n#houseflipping #fixandflip #dealanalysis\n\nExample deal. Estimates only. Not financial advice.",
+   "tiktok": "$124,900 asking, $205K ARV, heavy rehab. Profit at asking: −$5,203. Would you buy it? Link is on my IG @dealledgerhq #houseflipping #fixandflip #dealanalysis #realestateinvesting",
+   "tiktok_title": "Would you buy this flip?",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-17_would_you_buy.mp4",
+   "metricool_ids": {}
+  },
+  {
+   "date": "2026-12-18",
+   "file": "posts/2026-12-18_three_loans.mp4",
+   "topic": "loan comparison: hard money vs conventional vs HELOC on one flip",
+   "instagram": "Same flip, 3 loans.\n\n$105,000 asking, $189,000 ARV, light rehab $20,625, sold at month 6.\nTotal financing cost: hard money $10,069, conventional $7,872, HELOC $4,029.\nExpected profit: $32,446 / $34,644 / $38,486. A HELOC puts your own home on the line.\n\nComment CALC and I'll DM you the free calculator.\n\n#houseflipping #hardmoney #realestatefinancing #realestateinvesting #fixandflip\n\nExample deal. Estimates only. Not financial advice.",
+   "facebook": "Same flip, 3 loans.\n\n$105,000 asking, $189,000 ARV, light rehab $20,625, sold at month 6.\nTotal financing cost: hard money $10,069, conventional $7,872, HELOC $4,029.\nExpected profit: $32,446 / $34,644 / $38,486. A HELOC puts your own home on the line.\n\nComment CALC and we'll send you the free calculator.\n\n#houseflipping #hardmoney #realestatefinancing\n\nExample deal. Estimates only. Not financial advice.",
+   "tiktok": "Same flip, 3 loans: financing cost $10,069 hard money, $7,872 conventional, $4,029 HELOC. Link is on my IG @dealledgerhq #houseflipping #hardmoney #realestatefinancing",
+   "tiktok_title": "Same flip, 3 loans",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-18_three_loans.mp4",
+   "metricool_ids": {}
+  },
+  {
+   "date": "2026-12-19",
+   "file": "posts/2026-12-19_brrrr_low_appraisal.mp4",
+   "topic": "BRRRR mistake: assuming the appraisal comes in where you need it (tip)",
+   "instagram": "BRRRR mistake: assuming the appraisal comes in where you need it.\n\nA low appraisal means more of your cash stays in the deal.\nBefore you buy: ARV from sold comps, run it at a lower value too, and decide if you can live with cash left in.\nAt the appraisal, give the appraiser your sold comps and a list of the work done.\n\nComment CALC and I'll DM you the free calculator.\n\n#brrrr #brrrrmethod #rentalproperty #realestateinvesting #newinvestor\n\nEstimates only. Not financial advice.",
+   "facebook": "BRRRR mistake: assuming the appraisal comes in where you need it.\n\nA low appraisal means more of your cash stays in the deal.\nBefore you buy: ARV from sold comps, run it at a lower value too, and decide if you can live with cash left in.\nAt the appraisal, give the appraiser your sold comps and a list of the work done.\n\nComment CALC and we'll send you the free calculator.\n\n#brrrr #brrrrmethod #rentalproperty\n\nEstimates only. Not financial advice.",
+   "tiktok": "BRRRR tip: run the deal at a lower appraisal before you buy. If it only works at the high number, the price is too high. Link is on my IG @dealledgerhq #brrrr #brrrrmethod #rentalproperty",
+   "tiktok_title": "BRRRR: plan for a low appraisal",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-19_brrrr_low_appraisal.mp4",
+   "metricool_ids": {}
+  },
+  {
+   "date": "2026-12-20",
+   "file": "posts/2026-12-20_rehab_level.mp4",
+   "topic": "mistake: guessing the rehab level (same flip, light vs heavy)",
+   "instagram": "Same house. Two rehab guesses. One says GO, one says pass.\n\n$98,000 asking, $190,000 ARV, 1,300 sq ft.\nLight rehab $21,450: max offer $107,072, profit at asking $39,208, worst case $17,806.\nHeavy rehab $50,050: max offer $78,472, profit at asking $10,179, worst case −$11,223.\nWalk it with a contractor before you offer.\n\nComment CALC and I'll DM you the free calculator.\n\n#houseflipping #fixandflip #rehab #realestateinvesting #newinvestor\n\nExample deal. Estimates only. Not financial advice.",
+   "facebook": "Same house. Two rehab guesses. One says GO, one says pass.\n\n$98,000 asking, $190,000 ARV, 1,300 sq ft.\nLight rehab $21,450: max offer $107,072, profit at asking $39,208, worst case $17,806.\nHeavy rehab $50,050: max offer $78,472, profit at asking $10,179, worst case −$11,223.\nWalk it with a contractor before you offer.\n\nComment CALC and we'll send you the free calculator.\n\n#houseflipping #fixandflip #rehab\n\nExample deal. Estimates only. Not financial advice.",
+   "tiktok": "Same house: light rehab says GO, heavy rehab says pass. Walk it with a contractor before you offer. Link is on my IG @dealledgerhq #houseflipping #fixandflip #rehab",
+   "tiktok_title": "Same house, two rehab guesses",
+   "media_url": "https://raw.githubusercontent.com/flipdealcalc/media/main/posts/2026-12-20_rehab_level.mp4",
+   "metricool_ids": {}
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-20_rehab_level",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Same house. Two rehab guesses.",
+   "sub": "One says GO. One says pass.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$98,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$190,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,300 sq ft",
+     "ink"
+    ]
+   ],
+   "caption": "Example deal. 3 bed two-story.",
+   "dur": 4.0
+  },
+  {
+   "kind": "stats",
+   "title": "Light rehab",
+   "rows": [
+    [
+     "Rehab",
+     "$21,450",
+     "amber"
+    ],
+    [
+     "Max offer",
+     "$107,072",
+     "ink"
+    ],
+    [
+     "Profit at asking",
+     "$39,208",
+     "good"
+    ],
+    [
+     "Worst case",
+     "$17,806",
+     "good"
+    ]
+   ],
+   "caption": "Verdict: GO.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "Heavy rehab",
+   "rows": [
+    [
+     "Rehab",
+     "$50,050",
+     "bad"
+    ],
+    [
+     "Max offer",
+     "$78,472",
+     "ink"
+    ],
+    [
+     "Profit at asking",
+     "$10,179",
+     "amber"
+    ],
+    [
+     "Worst case",
+     "−$11,223",
+     "bad"
+    ]
+   ],
+   "caption": "Verdict: pass or negotiate.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Walk it before you offer.",
+   "sub": "Roof, HVAC, plumbing, electrical, foundation. Get a contractor's eyes on it.",
+   "dur": 4.4
+  },
+  {
+   "kind": "end",
+   "title": "Know the rehab before the offer",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

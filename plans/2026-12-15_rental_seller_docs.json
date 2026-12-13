@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-15_rental_seller_docs",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Buying a rented house?",
+   "sub": "Ask the seller for these first.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "Ask for",
+   "rows": [
+    [
+     "Leases",
+     "Every unit",
+     "amber"
+    ],
+    [
+     "Rent roll",
+     "Who pays what",
+     "amber"
+    ],
+    [
+     "Deposits",
+     "Held, and where",
+     "amber"
+    ]
+   ],
+   "caption": "Match the leases to the rent roll.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "Then ask for",
+   "rows": [
+    [
+     "Utility bills",
+     "Who pays which",
+     "amber"
+    ],
+    [
+     "Repair history",
+     "Last 2 years",
+     "amber"
+    ],
+    [
+     "Late payers",
+     "Last 12 months",
+     "amber"
+    ]
+   ],
+   "caption": "A listing shows the good months.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Run the numbers on real rent.",
+   "sub": "Signed leases, not what the listing says it could rent for.",
+   "dur": 4.2
+  },
+  {
+   "kind": "card",
+   "title": "No paperwork?",
+   "sub": "Price it like the house is empty.",
+   "dur": 3.6
+  },
+  {
+   "kind": "end",
+   "title": "Check the paperwork before you buy",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

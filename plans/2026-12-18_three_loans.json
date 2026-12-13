@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-18_three_loans",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Same flip, 3 loans.",
+   "sub": "Hard money vs conventional vs HELOC.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$105,000",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$189,000",
+     "ink"
+    ],
+    [
+     "Rehab (light)",
+     "$20,625",
+     "amber"
+    ],
+    [
+     "Sold at",
+     "Month 6",
+     "ink"
+    ]
+   ],
+   "caption": "Example deal. 20% down on each loan.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Cash due at closing",
+   "rows": [
+    [
+     "Hard money",
+     "$27,363",
+     "amber"
+    ],
+    [
+     "Conventional",
+     "$26,621",
+     "amber"
+    ],
+    [
+     "HELOC",
+     "$24,275",
+     "amber"
+    ]
+   ],
+   "caption": "Points and lender fees differ.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "Total financing cost",
+   "rows": [
+    [
+     "Hard money",
+     "$10,069",
+     "bad"
+    ],
+    [
+     "Conventional",
+     "$7,872",
+     "amber"
+    ],
+    [
+     "HELOC",
+     "$4,029",
+     "good"
+    ]
+   ],
+   "caption": "Points, fees, draw fees and interest.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Profit (expected)",
+   "rows": [
+    [
+     "Hard money",
+     "$32,446",
+     "ink"
+    ],
+    [
+     "Conventional",
+     "$34,644",
+     "ink"
+    ],
+    [
+     "HELOC",
+     "$38,486",
+     "ink"
+    ]
+   ],
+   "caption": "A HELOC puts your own home on the line.",
+   "dur": 4.4
+  },
+  {
+   "kind": "end",
+   "title": "Price the loan, not just the house",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

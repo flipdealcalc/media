@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-16_lien_waivers",
+ "music": "chill",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Paying a contractor draw?",
+   "sub": "Get a lien waiver every time.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "Why it matters:",
+   "sub": "If your contractor doesn't pay a supplier or sub, they may be able to put a lien on your house.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "Every draw",
+   "rows": [
+    [
+     "Lien waiver",
+     "Contractor",
+     "amber"
+    ],
+    [
+     "Big suppliers",
+     "Theirs too",
+     "amber"
+    ],
+    [
+     "Filed with",
+     "That draw",
+     "good"
+    ]
+   ],
+   "caption": "No waiver, no next payment.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Track it next to the budget.",
+   "sub": "Draw date, amount, work done, waiver received.",
+   "dur": 4.2
+  },
+  {
+   "kind": "card",
+   "title": "Rules vary by state.",
+   "sub": "Ask your title company or attorney which forms to use.",
+   "dur": 3.8
+  },
+  {
+   "kind": "end",
+   "title": "Paper every payment",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

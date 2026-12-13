@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-17_would_you_buy",
+ "music": "playful",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Would you buy this flip?",
+   "sub": "3 bed cape cod, heavy rehab.",
+   "dur": 3.0
+  },
+  {
+   "kind": "stats",
+   "title": "The deal",
+   "rows": [
+    [
+     "Asking",
+     "$124,900",
+     "ink"
+    ],
+    [
+     "ARV",
+     "$205,000",
+     "ink"
+    ],
+    [
+     "Size",
+     "1,350 sq ft",
+     "ink"
+    ],
+    [
+     "Rehab (heavy)",
+     "$51,975",
+     "amber"
+    ]
+   ],
+   "caption": "Example deal. $80K between asking and ARV.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "Every cost counted",
+   "rows": [
+    [
+     "Buying costs",
+     "$6,074",
+     "amber"
+    ],
+    [
+     "Holding (6 months)",
+     "$10,800",
+     "amber"
+    ],
+    [
+     "Selling costs",
+     "$16,455",
+     "amber"
+    ]
+   ],
+   "caption": "Add them up before you decide.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/w1217_profit.jpg",
+   "title": "Profit at asking: −$5,203",
+   "caption": "Worst case: −$27,727.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/w1217_offer.jpg",
+   "title": "Max offer: $90,217",
+   "caption": "Asking is $34,683 over max.",
+   "dur": 4.0
+  },
+  {
+   "kind": "end",
+   "title": "Would you make an offer? Comment below",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}

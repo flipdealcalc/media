@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-19_brrrr_low_appraisal",
+ "music": "tense",
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "BRRRR mistake:",
+   "sub": "Assuming the appraisal comes in where you need it.",
+   "dur": 3.4
+  },
+  {
+   "kind": "card",
+   "title": "Low appraisal = more cash left in.",
+   "sub": "The refi loan is based on what the appraiser says it's worth.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Before you buy",
+   "rows": [
+    [
+     "ARV",
+     "Sold comps",
+     "amber"
+    ],
+    [
+     "Run it",
+     "At a lower value",
+     "amber"
+    ],
+    [
+     "Ask",
+     "Cash left in OK?",
+     "amber"
+    ]
+   ],
+   "caption": "If the answer is no, the price is too high.",
+   "dur": 4.8
+  },
+  {
+   "kind": "card",
+   "title": "At the appraisal:",
+   "sub": "Give the appraiser your sold comps and a list of the work done.",
+   "dur": 4.2
+  },
+  {
+   "kind": "end",
+   "title": "Plan for the low number",
+   "cta": "Free calculator · link in bio",
+   "dur": 3.4
+  }
+ ]
+}
