@@ -80,7 +80,7 @@
     ],
     [
      "Worst case",
-     "−$11,223",
+     "\u2212$11,223",
      "bad"
     ]
    ],
@@ -96,8 +96,30 @@
   {
    "kind": "end",
    "title": "Know the rehab before the offer",
-   "cta": "Free calculator · link in bio",
+   "cta": "Free calculator \u00b7 link in bio",
    "dur": 3.4
   }
- ]
+ ],
+ "cover": {
+  "kicker": "New flippers miss this",
+  "lines": [
+   [
+    "SAME HOUSE.",
+    "w"
+   ],
+   [
+    "TWO REHAB",
+    "w"
+   ],
+   [
+    "GUESSES.",
+    "g"
+   ],
+   [
+    "ONE SAYS GO.",
+    "g"
+   ]
+  ],
+  "bg": "shots/r1220hv_rehab.jpg"
+ }
 }

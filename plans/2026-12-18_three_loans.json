@@ -108,8 +108,30 @@
   {
    "kind": "end",
    "title": "Price the loan, not just the house",
-   "cta": "Free calculator · link in bio",
+   "cta": "Free calculator \u00b7 link in bio",
    "dur": 3.4
   }
- ]
+ ],
+ "cover": {
+  "kicker": "New to flipping?",
+  "lines": [
+   [
+    "SAME FLIP.",
+    "w"
+   ],
+   [
+    "3 LOANS.",
+    "w"
+   ],
+   [
+    "WHICH ONE",
+    "g"
+   ],
+   [
+    "WINS?",
+    "g"
+   ]
+  ],
+  "bg": "shots/l1218_loans.jpg"
+ }
 }

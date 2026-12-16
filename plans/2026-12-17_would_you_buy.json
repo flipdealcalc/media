@@ -62,8 +62,8 @@
   {
    "kind": "shot",
    "img": "shots/w1217_profit.jpg",
-   "title": "Profit at asking: −$5,203",
-   "caption": "Worst case: −$27,727.",
+   "title": "Profit at asking: \u2212$5,203",
+   "caption": "Worst case: \u2212$27,727.",
    "dur": 4.2
   },
   {
@@ -76,8 +76,30 @@
   {
    "kind": "end",
    "title": "Would you make an offer? Comment below",
-   "cta": "Free calculator · link in bio",
+   "cta": "Free calculator \u00b7 link in bio",
    "dur": 3.4
   }
- ]
+ ],
+ "cover": {
+  "kicker": "Would you buy it?",
+  "lines": [
+   [
+    "$124,900 ASKING.",
+    "w"
+   ],
+   [
+    "$205K ARV.",
+    "w"
+   ],
+   [
+    "GOOD DEAL OR",
+    "g"
+   ],
+   [
+    "BAD DEAL?",
+    "g"
+   ]
+  ],
+  "bg": "shots/w1217_deal.jpg"
+ }
 }

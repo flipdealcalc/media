@@ -46,8 +46,30 @@
   {
    "kind": "end",
    "title": "Plan for the low number",
-   "cta": "Free calculator · link in bio",
+   "cta": "Free calculator \u00b7 link in bio",
    "dur": 3.4
   }
- ]
+ ],
+ "cover": {
+  "kicker": "New to BRRRR?",
+  "lines": [
+   [
+    "THE APPRAISAL",
+    "w"
+   ],
+   [
+    "CAME IN",
+    "w"
+   ],
+   [
+    "LOW.",
+    "g"
+   ],
+   [
+    "NOW WHAT?",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_brrrr_results.jpg"
+ }
 }

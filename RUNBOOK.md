@@ -6,7 +6,8 @@ This repo holds everything needed to make and schedule one week of **Deal Ledger
 - Brand: **Deal Ledger**: spreadsheets for flips, rentals and BRRRRs. "Analyze the deal. Then run it."
 - Metricool brand id: **7803252**, timezone America/Indianapolis. Call `getBrandSettings` first: `networksData` lists the networks actually connected and their current handles. Only schedule to networks listed there. Handles: Instagram **@dealledgerhq**, TikTok **@dealledgerhq**, Facebook Page **Deal Ledger** (renamed 2026-11-03 from flipdealcalc). Metricool may keep showing the old names for a while; the connections still post to the renamed accounts. Never use @flipdealcalc in captions.
 - TikTok is a General account (no clickable bio link until verified or 1,000 followers): TikTok captions point to the Instagram handle for the link.
-- Store (Gumroad): **https://dealledgerhq.gumroad.com** (username changed from flipdealcalc on 2026-11-04; flipdealcalc.gumroad.com links no longer work, never use them).
+- Store: **Shopify, https://dealledgerhq.com** (product pages at https://dealledgerhq.com/products/<handle>: free-flip-calculator, flip-deal-calculator, rental-deal-calculator, brrrr-calculator, flip-project-tracker, rental-portfolio-tracker, deal-pipeline, portfolio-dashboard, investor-toolkit, wholesale-deal-analyzer, wholesaler-toolkit, comps-arv-calculator, cash-buyers-list, seller-offer-sheet). Link these, not Gumroad.
+- Old store (Gumroad, no longer promoted): **https://dealledgerhq.gumroad.com** (username changed from flipdealcalc on 2026-11-04; flipdealcalc.gumroad.com links no longer work, never use them).
   - Live (checked 2026-11-04): /l/flip (Flip Deal Calculator, $39), /l/free (free web flip calculator), /l/rental (Rental Deal Calculator, $29), /l/brrrr (BRRRR Calculator, $29), /l/flip-tracker (Flip Project Tracker, $39), /l/rental-tracker (Rental Portfolio Tracker, $49)
   - Also live: /l/deal-pipeline (Deal Pipeline, $19), /l/investor-toolkit (Investor Toolkit bundle, all 7, $129). Portfolio Dashboard ($19): check `log/store_links.json` for its URL. If a link isn't listed there, don't link that product; say "link in bio" on Instagram or skip the link.
   - Before promoting any product link, fetch it and make sure it loads.
@@ -37,16 +38,19 @@ This repo holds everything needed to make and schedule one week of **Deal Ledger
    - Tool tour (sales post): one tool at a time, or the Investor Toolkit bundle
 4. Numbers: use ONLY numbers printed by `calc_shot.py` or `xl_calc.py` (or a previous plan in this repo). Never type a number you didn't get from a tool. Midwest-typical deals: $60K–$300K.
 5. Write `plans/YYYY-MM-DD_slug.json` for each day (format in `tools/render_plan.py`), 18–28 seconds, 5–7 scenes, ending with an `end` scene: cta "Free calculator · link in bio" (or "Toolkit · link in bio" for a sales post).
+5b. COVER (required, every post): add a `cover` block to each plan and run `python3 tools/cover.py plans/<id>.json` → `covers/<id>.jpg`. Grid style: kicker like "NEW TO RENTALS?" / "NEW FLIPPERS MISS THIS" / "WOULD YOU BUY IT?"; 2–4 short ALL-CAPS headline lines, first lines "w" (white), last 1–2 lines "g" (gold); a punchy question or claim, numbers from the tools only; `bg` = one of that post's shots. Look at every cover before scheduling. The videos open on a black frame, so without a cover the Instagram grid shows a black tile.
 6. Render: `python3 tools/render_plan.py plans/<each>.json`. Open a few frames from `build/<id>/` and check that text fits and doesn't overlap. Fix and re-render if needed.
 7. Write `log/week_YYYY-MM-DD.json` (same shape as week_2026-11-02.json) with captions per network:
-   - Instagram: hook line, 1–3 short lines with the numbers, CTA "Comment CALC and I'll DM you the free calculator." (or "Link in bio"), 4–5 hashtags.
-   - Facebook: same as Instagram but a full link instead of "link in bio" (for example https://dealledgerhq.gumroad.com/l/free), 2–3 hashtags.
+   - Instagram: hook line, 1–3 short lines with the numbers, CTA "Run your own deal: free flip calculator at the link in bio (dealledgerhq.com).", 4–5 hashtags. Never "comment CALC for a DM": nobody answers DMs.
+   - Facebook: same as Instagram but a full Shopify product link instead of "link in bio" (default https://dealledgerhq.com/products/free-flip-calculator), 2–3 hashtags.
+   - YouTube Short: searchable title under 70 chars, 2–3 sentence description with the product link.
    - TikTok: one or two sentences plus "Link is on my IG @dealledgerhq", 3–4 hashtags. Needs `tiktokData.title` (short hook).
 8. Commit and push (posts/, plans/, shots/, log/). Wait ~1 minute.
 9. Schedule in Metricool at 10:00 America/Indianapolis, one post per connected network per day (separate posts so each gets its own caption):
    - Instagram: `instagramData.type = "REEL"`, `showReelOnFeed: true`, `isAiGenerated: false`.
    - Facebook: `facebookData.type = "REEL"`.
    - TikTok: `tiktokData.title`, `privacyOption = "PUBLIC_TO_EVERYONE"`, `commercialContentOwnBrand: true`, `isAigc: false`.
+   - Every post with a video: `videoThumbnailUrl` = `https://raw.githubusercontent.com/flipdealcalc/media/main/covers/<id>.jpg` on Instagram, Facebook and YouTube (leave it off TikTok if Metricool rejects it).
    - `autoPublish: true`. Save each returned post id into the week log and push again.
 10. Send Ian a short report: last week's results per network and the top post, this week's 7 topics, and anything he should do (reply to deal comments, a failed post, a product link that isn't live).
 
