@@ -59,6 +59,15 @@ This repo holds everything needed to make and schedule one week of **Deal Ledger
 - Portfolio Dashboard has no spotlight yet: on 2026-11-04 its page (/l/portfolio) still showed the Rental Portfolio Tracker's name and $49 price. Before giving it a spotlight, fetch the page and confirm it says Portfolio Dashboard and $19.
 - After Nov 10, keep at most 2 product spotlights per week at 18:00, rotating products, and only for links in `log/store_links.json` that load.
 
+## Background footage (b-roll) — use it every week
+Ian wants real-estate footage playing behind the text, with lots of variety. Source: **Pexels** (free for commercial use, no attribution needed; never resell or redistribute the raw clips).
+1. Find clips: WebFetch `https://www.pexels.com/search/videos/<query>/` and collect /video/<slug>-<id>/ links. Rotate queries every week, for example: house exterior, suburban street, drone neighborhood, aerial houses, for sale sign, house keys, kitchen renovation, bathroom remodel, demolition interior, drywall, painting wall, contractor working, roofing, flooring install, home inspection, walkthrough empty house, real estate agent showing, signing contract, counting money, calculator desk, laptop spreadsheet, moving boxes, apartment building, duplex, old house, fixer upper, construction site, sunset suburb.
+2. Download: `curl -L -o broll/<id>.mp4 https://www.pexels.com/download/video/<id>/` (or a videos.pexels.com file link from the video page; prefer HD 1080p). Then shrink: `ffmpeg -i in.mp4 -t 12 -vf scale=-2:1080 -an -c:v libx264 -preset veryfast -crf 24 broll/<id>_s.mp4`. broll/ is git-ignored: never commit clips.
+3. Use them: give most scenes (always the opening card and the end card; stats/shot scenes too when it doesn't hurt readability) a `"bg": "broll/<id>_s.mp4"` and vary `"bg_start"`. Use 3–6 different clips per video, matched to the topic (flip → rehab/construction; rental → tenants/keys/apartments; wholesale → contracts/phone/neighborhoods). Use the opening clip as the cover `bg` too.
+4. Variety: record every clip id used in `log/broll_used.json` ({"<id>": "YYYY-MM-DD"}) and don't reuse a clip within 4 weeks.
+5. Skip clips showing a recognizable brand, a readable street address or real estate sign with a company name, or anything unrelated to homes and money.
+6. If pexels.com can't be reached from the shell (network blocked), render without footage as before and tell Ian in the report that footage downloads are blocked.
+
 ## Hard rules (no human reviews these posts)
 - No promises of profit or income. No "guaranteed", "passive income", "get rich" language.
 - No fake reviews, testimonials, buyer counts or sales claims.

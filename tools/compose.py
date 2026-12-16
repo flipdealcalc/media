@@ -45,7 +45,26 @@ def colorize(text):
     if t.startswith("−") or t.startswith("-"): return BAD
     return INK
 
+OVERLAY = False   # set True to draw a scene as a see-through layer over background footage
+
 def base(brand=True):
+    if OVERLAY:
+        # dark scrim over the footage: lighter at the top, darker where text sits
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sc = Image.new("L", (W, H), 0)
+        sd = ImageDraw.Draw(sc)
+        for yy in range(H):
+            sd.line([(0, yy), (W, yy)], fill=int(120 + 80 * min(1, yy / 900)))
+        im.putalpha(sc)
+        im.paste((8, 12, 10, 0), (0, 0, W, H), Image.new("L", (W, H), 0))
+        d = ImageDraw.Draw(im)
+        if brand:
+            f = F("bold", 30)
+            label = os.environ.get("POST_BRAND", "DEAL LEDGER")
+            tw = d.textlength(label, font=f)
+            d.rounded_rectangle((SAFE_L, 118, SAFE_L + tw + 40, 170), radius=26, outline=ACCENT, width=3)
+            d.text((SAFE_L + 20, 126), label, font=f, fill=ACCENT)
+        return im, d
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     # soft accent glow top-left

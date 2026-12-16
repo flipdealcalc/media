@@ -12,7 +12,7 @@ Usage:
 
 plan["cover"] = {"kicker": "NEW TO RENTALS?",
                  "lines": [["HOW MUCH", "w"], ["CASH FOR", "w"], ["YOUR FIRST", "g"], ["RENTAL?", "g"]],
-                 "bg": "shots/r1202_deal.jpg"}      # bg optional
+                 "bg": "broll/<clip>.mp4"}           # bg optional: a still/screenshot or a b-roll clip (frame at 1s)
 Writes covers/<id>.jpg. Use it as videoThumbnailUrl:
   https://raw.githubusercontent.com/flipdealcalc/media/main/covers/<id>.jpg
 """
@@ -34,6 +34,11 @@ def font(size, w="InterDisplay-Black.otf"):
 
 
 def background(path):
+    if path and os.path.exists(path) and path.lower().endswith((".mp4", ".mov", ".webm")):
+        import subprocess, tempfile
+        still = tempfile.mktemp(suffix=".jpg")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1", "-i", path, "-frames:v", "1", still], check=True)
+        path = still
     if path and os.path.exists(path):
         im = Image.open(path).convert("RGB")
         im = ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.35))
