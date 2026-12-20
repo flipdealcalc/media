@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-24_change_orders",
+ "music": "upbeat",
+ "cover": {
+  "kicker": "NEW FLIPPERS MISS THIS",
+  "lines": [
+   [
+    "\"WHILE WE'RE",
+    "w"
+   ],
+   [
+    "IN THERE...\"",
+    "w"
+   ],
+   [
+    "GET IT IN",
+    "g"
+   ],
+   [
+    "WRITING.",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_fliptrk_pl.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "\"While we're in there...\"",
+   "sub": "The most expensive words on a rehab.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "Small changes add up.",
+   "sub": "Most flips don't blow the budget in one hit. It's ten small add-ons.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "Every change order",
+   "rows": [
+    [
+     "What",
+     "Exact scope",
+     "ink"
+    ],
+    [
+     "Price",
+     "Before work",
+     "amber"
+    ],
+    [
+     "Days",
+     "Timeline impact",
+     "amber"
+    ],
+    [
+     "Signed",
+     "Both of you",
+     "good"
+    ]
+   ],
+   "caption": "No price, no start.",
+   "dur": 5.0
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_fliptrk_pl.jpg",
+   "title": "Watch profit move as you spend",
+   "caption": "Add each change to the budget the day you approve it.",
+   "dur": 4.6
+  },
+  {
+   "kind": "end",
+   "title": "No surprise invoices",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

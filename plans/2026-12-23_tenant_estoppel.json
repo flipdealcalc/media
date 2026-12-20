@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-23_tenant_estoppel",
+ "music": "tense",
+ "cover": {
+  "kicker": "BUYING A RENTED HOUSE?",
+  "lines": [
+   [
+    "DON'T TRUST",
+    "w"
+   ],
+   [
+    "THE RENT ROLL.",
+    "w"
+   ],
+   [
+    "ASK THE",
+    "g"
+   ],
+   [
+    "TENANTS.",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_rental_results.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Buying a rented house?",
+   "sub": "Don't just trust the seller's rent roll.",
+   "dur": 3.2
+  },
+  {
+   "kind": "card",
+   "title": "Ask each tenant to confirm it in writing.",
+   "sub": "Often called a tenant estoppel letter.",
+   "dur": 4.2
+  },
+  {
+   "kind": "stats",
+   "title": "Each tenant confirms",
+   "rows": [
+    [
+     "Rent",
+     "Amount + date",
+     "amber"
+    ],
+    [
+     "Deposit",
+     "How much paid",
+     "amber"
+    ],
+    [
+     "Lease",
+     "Start and end",
+     "amber"
+    ],
+    [
+     "Side deals",
+     "Any promises?",
+     "bad"
+    ]
+   ],
+   "caption": "\"Free month\" or a promised repair? Find out now.",
+   "dur": 5.2
+  },
+  {
+   "kind": "card",
+   "title": "Numbers don't match?",
+   "sub": "Run the deal on what the tenants say, not the listing.",
+   "dur": 4.0
+  },
+  {
+   "kind": "card",
+   "title": "Ask your attorney or title company",
+   "sub": "which form to use in your state.",
+   "dur": 3.4
+  },
+  {
+   "kind": "end",
+   "title": "Verify before you buy",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

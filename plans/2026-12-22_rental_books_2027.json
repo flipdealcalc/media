@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-22_rental_books_2027",
+ "music": "chill",
+ "cover": {
+  "kicker": "NEW YEAR, CLEAN BOOKS",
+  "lines": [
+   [
+    "SET UP YOUR",
+    "w"
+   ],
+   [
+    "2027 RENTAL",
+    "w"
+   ],
+   [
+    "TRACKER IN",
+    "g"
+   ],
+   [
+    "10 MINUTES",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_renttrk_dash.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Own rentals?",
+   "sub": "Set up your 2027 books before January gets busy.",
+   "dur": 3.2
+  },
+  {
+   "kind": "stats",
+   "title": "10-minute setup",
+   "rows": [
+    [
+     "1. One tab",
+     "Per property",
+     "ink"
+    ],
+    [
+     "2. Leases",
+     "End dates in",
+     "ink"
+    ],
+    [
+     "3. Categories",
+     "Schedule E lines",
+     "ink"
+    ],
+    [
+     "4. Receipts",
+     "One folder",
+     "good"
+    ]
+   ],
+   "caption": "Do it once. Every month adds up on its own.",
+   "dur": 5.0
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_renttrk_dash.jpg",
+   "title": "Every property on one screen",
+   "caption": "3 properties, 7 units, $7,075/month rent roll.",
+   "dur": 4.4
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_renttrk_sche.jpg",
+   "title": "Expenses sorted as you log them",
+   "caption": "Tax time is a summary, not a shoebox.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Not tax advice.",
+   "sub": "Ask your CPA how to report your rentals.",
+   "dur": 3.2
+  },
+  {
+   "kind": "end",
+   "title": "Start 2027 organized",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

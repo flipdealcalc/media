@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-25_walkthrough_checklist",
+ "music": "playful",
+ "cover": {
+  "kicker": "BEFORE YOU OFFER ON A FLIP",
+  "lines": [
+   [
+    "5 THINGS",
+    "w"
+   ],
+   [
+    "TO CHECK ON",
+    "w"
+   ],
+   [
+    "THE",
+    "g"
+   ],
+   [
+    "WALKTHROUGH",
+    "g"
+   ]
+  ],
+  "bg": "shots/v2_heavy.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Walking a flip?",
+   "sub": "Check the 5 big-ticket items before you guess a rehab number.",
+   "dur": 3.4
+  },
+  {
+   "kind": "stats",
+   "title": "Big-ticket checklist",
+   "rows": [
+    [
+     "Roof",
+     "Age, soft spots",
+     "amber"
+    ],
+    [
+     "Foundation",
+     "Cracks, slopes",
+     "bad"
+    ],
+    [
+     "Electrical",
+     "Panel, wiring",
+     "amber"
+    ],
+    [
+     "Sewer line",
+     "Get it scoped",
+     "amber"
+    ],
+    [
+     "HVAC + water heater",
+     "Age",
+     "ink"
+    ]
+   ],
+   "caption": "These turn a light rehab into a heavy one.",
+   "dur": 5.6
+  },
+  {
+   "kind": "card",
+   "title": "Any red flag?",
+   "sub": "Run the deal at a heavier rehab level before you offer.",
+   "dur": 4.0
+  },
+  {
+   "kind": "shot",
+   "img": "shots/v2_heavy.jpg",
+   "title": "Same house, heavier rehab",
+   "caption": "Lower max offer. Know it before you sign.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Then get a real inspection",
+   "sub": "and a contractor bid before you close.",
+   "dur": 3.4
+  },
+  {
+   "kind": "end",
+   "title": "Offer on facts, not hope",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

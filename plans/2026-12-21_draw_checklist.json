@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-21_draw_checklist",
+ "music": "tense",
+ "cover": {
+  "kicker": "PAYING A CONTRACTOR DRAW?",
+  "lines": [
+   [
+    "GET THESE 4",
+    "w"
+   ],
+   [
+    "THINGS",
+    "w"
+   ],
+   [
+    "BEFORE YOU",
+    "g"
+   ],
+   [
+    "PAY.",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_fliptrk_budget.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Paying a contractor draw?",
+   "sub": "Get these 4 things before the money leaves your account.",
+   "dur": 3.4
+  },
+  {
+   "kind": "stats",
+   "title": "Before every draw",
+   "rows": [
+    [
+     "1. Invoice",
+     "Matches scope",
+     "amber"
+    ],
+    [
+     "2. Photos",
+     "Work done",
+     "amber"
+    ],
+    [
+     "3. Walk it",
+     "See it yourself",
+     "amber"
+    ],
+    [
+     "4. Lien waiver",
+     "From last draw",
+     "good"
+    ]
+   ],
+   "caption": "Pay for work that's done, not work that's promised.",
+   "dur": 5.2
+  },
+  {
+   "kind": "card",
+   "title": "Never pay ahead of the work.",
+   "sub": "If the draw is bigger than the work in place, you're the one taking the risk.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_fliptrk_budget.jpg",
+   "title": "Log every draw against the budget",
+   "caption": "Budget vs actual by trade, so overruns show up early.",
+   "dur": 4.6
+  },
+  {
+   "kind": "card",
+   "title": "Rules vary by state.",
+   "sub": "Ask your title company or attorney which waiver forms to use.",
+   "dur": 3.6
+  },
+  {
+   "kind": "end",
+   "title": "Paper every payment",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

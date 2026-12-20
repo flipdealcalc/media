@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-26_rental_bank_account",
+ "music": "chill",
+ "cover": {
+  "kicker": "LANDLORD MISTAKE",
+  "lines": [
+   [
+    "RENT GOING",
+    "w"
+   ],
+   [
+    "INTO YOUR",
+    "w"
+   ],
+   [
+    "PERSONAL",
+    "g"
+   ],
+   [
+    "ACCOUNT?",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_renttrk_sche.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Rent landing in your personal account?",
+   "sub": "That's how tax time turns into a weekend of digging.",
+   "dur": 3.8
+  },
+  {
+   "kind": "stats",
+   "title": "Cleaner setup for 2027",
+   "rows": [
+    [
+     "Account",
+     "Rentals only",
+     "good"
+    ],
+    [
+     "Deposits",
+     "Per tenant",
+     "ink"
+    ],
+    [
+     "Expenses",
+     "Paid from it",
+     "ink"
+    ],
+    [
+     "Monthly",
+     "15-min review",
+     "good"
+    ]
+   ],
+   "caption": "Every dollar has one home.",
+   "dur": 5.0
+  },
+  {
+   "kind": "card",
+   "title": "Then log it by property.",
+   "sub": "Rent, repairs, insurance, taxes, interest: each on its own line.",
+   "dur": 4.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_renttrk_sche.jpg",
+   "title": "Sorted for Schedule E",
+   "caption": "One summary to hand your CPA.",
+   "dur": 4.4
+  },
+  {
+   "kind": "card",
+   "title": "Not tax or legal advice.",
+   "sub": "Ask your CPA how to set up your rental books.",
+   "dur": 3.2
+  },
+  {
+   "kind": "end",
+   "title": "Keep rental money separate",
+   "cta": "Free calculator \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}

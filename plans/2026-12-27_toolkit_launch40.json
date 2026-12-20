@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-27_toolkit_launch40",
+ "music": "upbeat",
+ "cover": {
+  "kicker": "ANALYZE THE DEAL. THEN RUN IT.",
+  "lines": [
+   [
+    "7 INVESTOR",
+    "w"
+   ],
+   [
+    "SPREADSHEETS.",
+    "w"
+   ],
+   [
+    "40% OFF:",
+    "g"
+   ],
+   [
+    "LAUNCH40",
+    "g"
+   ]
+  ],
+  "bg": "shots/prod_bundle_cover.jpg"
+ },
+ "scenes": [
+  {
+   "kind": "card",
+   "title": "Planning 2027 deals?",
+   "sub": "Analyze the deal. Then run it.",
+   "dur": 3.2
+  },
+  {
+   "kind": "shot",
+   "img": "shots/prod_bundle_cover.jpg",
+   "title": "The Deal Ledger Investor Toolkit",
+   "caption": "3 calculators, 3 trackers and a portfolio dashboard.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "Analyze before you buy",
+   "rows": [
+    [
+     "Flip",
+     "Max offer",
+     "ink"
+    ],
+    [
+     "Rental",
+     "Cash flow, DSCR",
+     "ink"
+    ],
+    [
+     "BRRRR",
+     "Cash left in",
+     "ink"
+    ]
+   ],
+   "caption": "Excel + Google Sheets.",
+   "dur": 4.4
+  },
+  {
+   "kind": "stats",
+   "title": "Run it after you buy",
+   "rows": [
+    [
+     "Flip tracker",
+     "Budget, draws",
+     "ink"
+    ],
+    [
+     "Rental tracker",
+     "Schedule E",
+     "ink"
+    ],
+    [
+     "Pipeline + dashboard",
+     "Leads, equity",
+     "ink"
+    ]
+   ],
+   "caption": "Buy once. No subscription.",
+   "dur": 4.6
+  },
+  {
+   "kind": "stats",
+   "title": "All 7 tools",
+   "rows": [
+    [
+     "Bought separately",
+     "$223",
+     "ink"
+    ],
+    [
+     "Investor Toolkit",
+     "$129",
+     "good"
+    ],
+    [
+     "Code LAUNCH40",
+     "40% off",
+     "good"
+    ]
+   ],
+   "caption": "Limited to the first 25 orders.",
+   "dur": 4.6
+  },
+  {
+   "kind": "end",
+   "title": "Get the whole system",
+   "cta": "Toolkit \u00b7 link in bio",
+   "dur": 3.4
+  }
+ ]
+}
